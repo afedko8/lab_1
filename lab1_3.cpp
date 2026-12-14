@@ -8,14 +8,3 @@ bool is_prime(unsigned int x){
     return 1;
 }
 
-int main(){
-    unsigned int N;
-    std::cin>>N;
-    for (size_t i = 1; i <= N; i++)
-    {
-        if (is_prime(i)) std::cout<<i<<' ';
-        if (i%10 ==0) std::cout<<std::endl; 
-        
-    }
-   return 0;
-}
