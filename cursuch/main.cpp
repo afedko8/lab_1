@@ -76,12 +76,17 @@ void IDZ_20(Matrix<int> &A,Matrix<int> &B,Matrix<int> &C){
  * цикле, пока пользователь не введёт 0 в главном меню.
  */
 int main(){
-    std::string path = "/Users/afedko/ETU/inf/lab_1/matrix_test.txt";   // не используется
-    // Пути к входным файлам с матрицами (относительно рабочей папки программы)
+    std::string test1_A = "tests_/test1/A.txt";
+    std::string test2_A = "tests_/test2/A.txt";
+    std::string test3_A = "tests_/test3/A.txt";
+    std::string test4_A = "tests_/test4/A.txt";
+    std::string test4_B = "tests_/test4/B.txt";
+    std::string test4_C = "tests_/test4/C.txt";
+    std::string test5_A = "tests_/test5/A.txt";
+    std::string test6_A = "tests_/test6/A.txt";
     std::string pathA = "matrices/A.txt";
     std::string pathB = "matrices/B.txt";
     std::string pathC = "matrices/C.txt";
-    // Пути к файлам для записи (отдельные, чтобы не затереть входные данные)
     std::string pathA_out = "matrices/A_out.txt";
     std::string pathB_out = "matrices/B_out.txt";
     std::string pathC_out = "matrices/C_out.txt";
@@ -99,11 +104,11 @@ int main(){
         // определяется автоматически. При ошибке - сообщение и возврат в меню
         if (menu_commands == 1)
         {
-            int a = A.input_from_file(pathA);
-            int b = B.input_from_file(pathB);
-            int c = C.input_from_file(pathC);
+            int a = A.input_from_file(test6_A);
+            int b = B.input_from_file(test4_B);
+            int c = C.input_from_file(test4_C);
             if (!(a && b && c)){
-                std::cout<<"Invalid input from file";
+                std::cout<<"Invalid input from file\n";
                 continue;
             }
             
